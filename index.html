@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divinity | Secure Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <div class="login-card">
+            
+            <!-- Left Side: Form Section -->
+            <div class="form-section">
+                <div class="logo">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="8 9 4 12 8 15"></polyline>
+                        <polyline points="16 9 20 12 16 15"></polyline>
+                        <line x1="14" y1="7" x2="10" y2="17"></line>
+                    </svg>
+                </div>
+
+                <h1>Welcome Back</h1>
+                <p class="subtitle">Access your secure developer space</p>
+
+                <form id="loginForm">
+                    <div class="input-box">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label>Email Address</label>
+                    </div>
+
+                    <div class="input-box">
+                        <input type="password" id="password" required placeholder=" ">
+                        <label>Password</label>
+                        <button type="button" id="togglePassword">👁</button>
+                    </div>
+
+                    <div class="options">
+                        <label>
+                            <input type="checkbox">
+                            Remember me
+                        </label>
+                        <a href="#">Forgot password?</a>
+                    </div>
+
+                    <button class="login-btn">Login</button>
+                    <p class="message" id="message"></p>
+                </form>
+
+                <footer>Code first, security always, impact forever.</footer>
+            </div>
+
+            <!-- Right Side: Animated Side Panel -->
+            <div class="visual-section">
+                <div class="animated-graphic">
+                    <div class="circle circle-outer"></div>
+                    <div class="circle circle-inner"></div>
+                    <div class="floating-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                </div>
+                <h2>Build Without Limits</h2>
+                <p>Deploy secure applications faster with our developer tools.</p>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
